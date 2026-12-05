@@ -3,20 +3,366 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Góc Tech Tối Giản — Deal Hub Phụ Kiện & Gia Dụng Chính Hãng</title>
+  <title>Deal Chính Hãng Chọn Lọc — Săn Sale 12/12</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 20px; background: #0f172a; color: #f8fafc; line-height: 1.6; }
-    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #1e293b; color: #38bdf8; font-size: 13px; }
-    h1 { margin-top: 12px; font-size: 28px; }
-    .disclosure { margin-top: 24px; padding: 14px 16px; border-left: 4px solid #f97316; background: #1e293b; border-radius: 8px; font-size: 14px; color: #cbd5e1; }
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 1.45rem;
+      margin: 0 0 8px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    .search-box {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 1rem;
+      margin: 14px 0 10px;
+      outline: none;
+    }
+    .search-box:focus { border-color: var(--accent); }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .badge-code {
+      background: rgba(249, 115, 22, 0.18);
+      color: #fdba74;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+    .badge-niche {
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card-thumb {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      display: block;
+      background: #0f172a;
+    }
+    .card-title {
+      font-size: 1.02rem;
+      margin: 0 0 6px;
+    }
+    .card-specs {
+      color: var(--muted);
+      font-size: 0.86rem;
+      margin: 0 0 12px;
+    }
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.9rem;
+    }
+    .price {
+      color: #fb923c;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .proof { color: var(--muted); }
+    .cta-btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+    .cta-btn:hover { background: var(--accent-hover); }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+      text-align: center;
+    }
   </style>
 </head>
 <body>
-  <span class="badge">#affiliate #tiepthilienket</span>
-  <h1>Góc Tech Tối Giản — Deal Hub 12.12</h1>
-  <p>Tổng hợp phụ kiện công nghệ, sạc nhanh GaN, đèn bàn làm việc &amp; đồ gia dụng thông minh chọn lọc từ gian hàng chính hãng Shopee Mall / Yêu Thích+.</p>
-  <div class="disclosure">
-    <strong>Minh bạch tiếp thị liên kết:</strong> Trang tổng hợp có chứa liên kết tiếp thị liên kết Shopee (#affiliate #tiepthilienket). Giá mua của bạn không đổi, kênh có thể nhận hoa hồng nhỏ từ sàn khi đơn hàng thành công.
-  </div>
+  <main class="wrap">
+    <header>
+      <h1>Deal Chính Hãng Chọn Lọc — Săn Sale 12/12</h1>
+      <p class="sub">Gõ mã sản phẩm (ví dụ <strong>#SP01</strong>) để mở đúng link chính hãng &amp; bỏ giỏ săn mã 12/12.</p>
+    </header>
+
+    <input id="searchInput" class="search-box" type="search" placeholder="Tìm nhanh theo mã #SP01 hoặc tên sản phẩm..." />
+    <div class="chips" id="nicheChips">
+      <button class="chip active" data-filter="all">Tất cả</button> <button class="chip" data-filter="tech">tech</button> <button class="chip" data-filter="home">home</button>
+    </div>
+
+    <section class="grid" id="dealGrid">
+      <article class="card" data-niche="tech" data-search="#sp01 onrdenhocdeban tech onr đèn học để bàn chống cận thị 3 chế độ sáng có đồng hồ, đèn bàn làm việc kèm ngăn chứa đồ gọn gàng">
+        <div class="card-top">
+          <span class="badge-code">#SP01</span>
+          <span class="badge-niche">tech</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mo6jyekhbg8x62" alt="ONR Đèn học để bàn chống cận thị 3 chế độ sáng có đồng hồ, đèn bàn làm việc kèm ngăn chứa đồ gọn gàng" loading="lazy" />
+        <h2 class="card-title">ONR Đèn học để bàn chống cận thị 3 chế độ sáng có đồng hồ, đèn bàn làm việc kèm ngăn chứa đồ gọn gàng</h2>
+        <p class="card-specs">ONR Lighting Shop (Shopee Mall) • Ánh sáng chống cận 3 chế độ màu • Tích hợp màn hình đồng hồ &amp; khay đựng bút tiện lợi</p>
+        <div class="card-meta">
+          <span class="price">375.240đ</span>
+          <span class="proof">★ 4.9 • Đã bán 1.000</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/4fyK73IZ7E" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="home" data-search="#sp02 bh1nambanuihoi home (bh 1 năm) bàn ủi hơi nước cầm tay samono sw-gsg200 2in1 phù hợp cho mọi loại vải dung tích lớn 200ml">
+        <div class="card-top">
+          <span class="badge-code">#SP02</span>
+          <span class="badge-niche">home</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvfs4r4zrrpi78" alt="(BH 1 năm) Bàn ủi hơi nước cầm tay SAMONO SW-GSG200 2in1 phù hợp cho mọi loại vải dung tích lớn 200ml" loading="lazy" />
+        <h2 class="card-title">(BH 1 năm) Bàn ủi hơi nước cầm tay SAMONO SW-GSG200 2in1 phù hợp cho mọi loại vải dung tích lớn 200ml</h2>
+        <p class="card-specs">SAMONO Store Việt Nam (Shopee Mall) • Ủi đứng &amp; ủi nằm 2in1 • Bình nước lớn 200ml làm phẳng nhanh • Bảo hành chính hãng 1 năm</p>
+        <div class="card-meta">
+          <span class="price">459.000đ</span>
+          <span class="proof">★ 4.9 • Đã bán 570</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/7VIVUJY48V" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="tech" data-search="#sp03 pinsacduphong tech pin sạc dự phòng 20000mah vention 22.5w, đạt chuẩn 3c, 2 cổng usb-a/c kèm dây sạc type c màn led cho điện thoại laptop">
+        <div class="card-top">
+          <span class="badge-code">#SP03</span>
+          <span class="badge-niche">tech</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mspa2ma6b5s64b" alt="Pin Sạc Dự Phòng 20000mAh Vention 22.5W, Đạt Chuẩn 3C, 2 Cổng USB-A/C Kèm Dây Sạc Type C Màn LED Cho Điện Thoại Laptop" loading="lazy" />
+        <h2 class="card-title">Pin Sạc Dự Phòng 20000mAh Vention 22.5W, Đạt Chuẩn 3C, 2 Cổng USB-A/C Kèm Dây Sạc Type C Màn LED Cho Điện Thoại Laptop</h2>
+        <p class="card-specs">Vention Official Store (Shopee Mall) • Dung lượng 20000mAh đạt chuẩn 3C • Sạc nhanh 22.5W USB-A/Type-C • Màn hình LED báo pin</p>
+        <div class="card-meta">
+          <span class="price">325.000đ</span>
+          <span class="proof">★ 4.9 • Đã bán 40.000</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/4B23W8KT85" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="tech" data-search="#sp04 banphimmang tech bàn phím màng không dây goojodoq: ba chế độ kết nối, 98 phím, không gây tiếng ồn, có màn hình led đèn">
+        <div class="card-top">
+          <span class="badge-code">#SP04</span>
+          <span class="badge-niche">tech</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-ml645h0y38jz52" alt="Bàn phím màng không dây Goojodoq: Ba chế độ kết nối, 98 phím, không gây tiếng ồn, có màn hình LED đèn" loading="lazy" />
+        <h2 class="card-title">Bàn phím màng không dây Goojodoq: Ba chế độ kết nối, 98 phím, không gây tiếng ồn, có màn hình LED đèn</h2>
+        <p class="card-specs">GOOJODOQ Official Shop (Shopee Mall) • Layout 98 phím gọn gàng • 3 chế độ kết nối không dây/có dây • Gõ êm chống ồn kèm màn hình LED</p>
+        <div class="card-meta">
+          <span class="price">349.000đ</span>
+          <span class="proof">★ 4.8 • Đã bán 776</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/4VetukJCSB" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="tech" data-search="#sp05 acerchuotkhong tech acer chuột không dây siêu yên m06 2.4ghz / bluetooth giảm tiếng ồn 1600 dpi cho laptop pc macbook">
+        <div class="card-top">
+          <span class="badge-code">#SP05</span>
+          <span class="badge-niche">tech</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mp3ck0hif7645b" alt="Acer Chuột không dây Siêu Yên M06 2.4GHz / Bluetooth giảm tiếng ồn 1600 DPI cho Laptop PC MacBook" loading="lazy" />
+        <h2 class="card-title">Acer Chuột không dây Siêu Yên M06 2.4GHz / Bluetooth giảm tiếng ồn 1600 DPI cho Laptop PC MacBook</h2>
+        <p class="card-specs">Acer Gadget Partner (Shopee Mall) • Silent click giảm ồn • Kết nối 2.4GHz / Bluetooth • 3 mức DPI tối đa 1600 DPI mỏng nhẹ</p>
+        <div class="card-meta">
+          <span class="price">247.000đ</span>
+          <span class="proof">★ 4.9 • Đã bán 928</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/4LLTiRJpn8" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="tech" data-search="#sp06 cusacnhanh tech củ sạc nhanh cuktech gan 40w siêu nhỏ gọn chân gập không nóng máy cho ip 18/17/16/ipad air/samsung s26">
+        <div class="card-top">
+          <span class="badge-code">#SP06</span>
+          <span class="badge-niche">tech</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mswwyq3oxiiv05" alt="Củ Sạc Nhanh CUKTECH GaN 40W Siêu Nhỏ Gọn Chân Gập Không Nóng Máy Cho iP 18/17/16/iPad Air/Samsung S26" loading="lazy" />
+        <h2 class="card-title">Củ Sạc Nhanh CUKTECH GaN 40W Siêu Nhỏ Gọn Chân Gập Không Nóng Máy Cho iP 18/17/16/iPad Air/Samsung S26</h2>
+        <p class="card-specs">CUKTECH Official Store (Shopee Mall) • Công nghệ GaN 40W mát máy • Chân gập siêu gọn • Sạc nhanh PD cho iPhone/iPad/Samsung</p>
+        <div class="card-meta">
+          <span class="price">253.000đ</span>
+          <span class="proof">★ 4.9 • Đã bán 594</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/40idJpL6T2" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="home" data-search="#sp07 binhgiunhiet home bình giữ nhiệt inochi fuji cylin 200ml - inox 316 mini nhỏ gọn giữ nóng lạnh 6-12h chống tràn">
+        <div class="card-top">
+          <span class="badge-code">#SP07</span>
+          <span class="badge-niche">home</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134211-81ztc-mpde92pgx4b0ac" alt="Bình giữ nhiệt Inochi Fuji Cylin 200ml - inox 316 mini nhỏ gọn giữ nóng lạnh 6-12h chống tràn" loading="lazy" />
+        <h2 class="card-title">Bình giữ nhiệt Inochi Fuji Cylin 200ml - inox 316 mini nhỏ gọn giữ nóng lạnh 6-12h chống tràn</h2>
+        <p class="card-specs">INOCHI Official (Shopee Mall) • Lõi inox 316 cao cấp • Thiết kế mini 200ml bỏ túi gọn nhẹ • Nắp kín chống tràn giữ nhiệt 6–12h</p>
+        <div class="card-meta">
+          <span class="price">216.240đ</span>
+          <span class="proof">★ 4.9 • Đã bán 2.000</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/2qWfvjppbe" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="home" data-search="#sp08 cocgiunhietinox home cốc giữ nhiệt inox 304 elmich 8380 dung tích 510ml chính hãng (6 màu)">
+        <div class="card-top">
+          <span class="badge-code">#SP08</span>
+          <span class="badge-niche">home</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mtq3kpx0h9tsee" alt="Cốc giữ nhiệt inox 304 Elmich 8380 dung tích 510ml chính hãng (6 màu)" loading="lazy" />
+        <h2 class="card-title">Cốc giữ nhiệt inox 304 Elmich 8380 dung tích 510ml chính hãng (6 màu)</h2>
+        <p class="card-specs">Elmich Việt Nam Chính Hãng (Shopee Mall) • Ruột inox 304 an toàn sức khỏe • Dung tích 510ml chuẩn bàn làm việc • Giữ nóng lạnh lâu</p>
+        <div class="card-meta">
+          <span class="price">240.000đ</span>
+          <span class="proof">★ 4.9 • Đã bán 2.000</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/30q682pCGf" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="home" data-search="#sp09 maysaytocgapgon home máy sấy tóc gấp gọn hodekt 1200w bản mới 3 chế độ gió &amp; nóng/lạnh công nghệ đèn xanh &amp; ion âm bảo vệ tóc">
+        <div class="card-top">
+          <span class="badge-code">#SP09</span>
+          <span class="badge-niche">home</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/cn-11134207-820l4-mve0w91ee2vb7d" alt="Máy Sấy Tóc Gấp Gọn HODEKT 1200W Bản Mới 3 Chế Độ Gió &amp; Nóng/Lạnh Công Nghệ Đèn Xanh &amp; Ion Âm Bảo Vệ Tóc" loading="lazy" />
+        <h2 class="card-title">Máy Sấy Tóc Gấp Gọn HODEKT 1200W Bản Mới 3 Chế Độ Gió &amp; Nóng/Lạnh Công Nghệ Đèn Xanh &amp; Ion Âm Bảo Vệ Tóc</h2>
+        <p class="card-specs">HODEKT Official Store (Shopee Mall) • Công suất 1200W gấp gọn tiện mang đi • 3 chế độ nhiệt nóng/lạnh • Ion âm giảm xơ rối tóc</p>
+        <div class="card-meta">
+          <span class="price">249.000đ</span>
+          <span class="proof">★ 4.8 • Đã bán 1.000</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/3B9WKLoYvg" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+      <article class="card" data-niche="home" data-search="#sp10 mayhutbuicamtay home máy hút bụi cầm tay không dây mini cánh nhôm lực hút 25000pa, công suất 120w, lọc hepa cho ô tô nhà cửa">
+        <div class="card-top">
+          <span class="badge-code">#SP10</span>
+          <span class="badge-niche">home</span>
+        </div>
+        <img class="card-thumb" src="https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mwcf75tsavwxd6" alt="Máy Hút Bụi Cầm Tay Không Dây Mini Cánh Nhôm Lực Hút 25000Pa, Công Suất 120W, Lọc HEPA Cho Ô Tô Nhà Cửa" loading="lazy" />
+        <h2 class="card-title">Máy Hút Bụi Cầm Tay Không Dây Mini Cánh Nhôm Lực Hút 25000Pa, Công Suất 120W, Lọc HEPA Cho Ô Tô Nhà Cửa</h2>
+        <p class="card-specs">Misuma Mall (Shopee Mall) • Không dây nhỏ gọn 120W • Cánh quạt nhôm lực hút 25000Pa • Lõi lọc HEPA vệ sinh bàn làm việc, sofa, ô tô</p>
+        <div class="card-meta">
+          <span class="price">169.000đ</span>
+          <span class="proof">★ 4.8 • Đã bán 1.000</span>
+        </div>
+        <a class="cta-btn" href="https://s.shopee.vn/7Kz5I0YhTS" target="_blank" rel="sponsored noopener noreferrer">
+          Xem giá ưu đãi trên sàn &rarr;
+        </a>
+      </article>
+    </section>
+
+    <footer>
+      <p>Công bố minh bạch: Trang tổng hợp chứa liên kết tiếp thị liên kết chính hãng (<strong>#affiliate</strong> / <strong>#tiepthilienket</strong>). Giá và khuyến mãi hiển thị theo thời điểm cập nhật trên sàn.</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const input = document.getElementById("searchInput");
+      const chips = Array.from(document.querySelectorAll("#nicheChips .chip"));
+      const cards = Array.from(document.querySelectorAll("#dealGrid .card"));
+      let activeNiche = "all";
+
+      function applyFilter() {
+        const q = (input.value || "").trim().toLowerCase();
+        cards.forEach((card) => {
+          const niche = card.getAttribute("data-niche") || "";
+          const hay = card.getAttribute("data-search") || "";
+          const matchNiche = activeNiche === "all" || niche === activeNiche;
+          const matchQuery = !q || hay.includes(q);
+          card.style.display = matchNiche && matchQuery ? "" : "none";
+        });
+      }
+
+      input.addEventListener("input", applyFilter);
+      chips.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          chips.forEach((c) => c.classList.remove("active"));
+          btn.classList.add("active");
+          activeNiche = btn.getAttribute("data-filter") || "all";
+          applyFilter();
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
